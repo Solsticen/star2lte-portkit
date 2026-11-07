@@ -13,11 +13,12 @@ Repo này giữ tài liệu, source, patch, script và manifest. Theo lựa ch�
 
 Giữ tên và byte của các file đã khóa. Repo này không đủ để chạy build ngay sau khi clone; các input bị loại cần được cung cấp lại trước.
 
-Sau khi cài lại, cài Git và Git LFS, sau đó clone repo bằng tài khoản được cấp quyền:
+Sau khi cài lại, cài Git rồi clone repo bằng tài khoản được cấp quyền. Trên Windows hãy chọn đường dẫn ngắn, ví dụ `C:\src`; các tên file trong overlay có thể vượt giới hạn đường dẫn mặc định:
 
 ```bash
-git clone https://github.com/Solsticen/star2lte-portkit.git
+git -c core.longpaths=true clone https://github.com/Solsticen/star2lte-portkit.git
 cd star2lte-portkit
+git config core.longpaths true
 ```
 
 Khôi phục các thư mục đầu vào và khóa ký vào đúng vị trí trong repo. Kiểm tra hash theo các manifest trong `manifests/`, rồi làm theo `README.md`, `VPS-HANDOFF.md` và `firmware/README.md` trên máy Linux build phù hợp. Chạy `python3 tools/portkit.py status --full` trước khi build; trạng thái lỗi cần được xử lý, không sửa manifest để bỏ qua kiểm tra.
