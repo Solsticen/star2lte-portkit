@@ -25,4 +25,15 @@ Khôi phục các thư mục đầu vào và khóa ký vào đúng vị trí tro
 
 Một số script chẩn đoán và đóng gói cũ còn dùng đường dẫn tuyệt đối của VPS hoặc `C:\adb`. Kiểm tra và điều chỉnh các đường dẫn theo máy mới trước khi dùng; các script chẩn đoán có marker thiết bị cũng yêu cầu file marker riêng nêu trên.
 
+## Khôi phục skill port ROM
+
+Skill nằm trong `skills/android-rom-port/`. Sau khi clone repo trên Windows, chạy trong PowerShell tại thư mục repo để cài skill vào Codex:
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.codex\skills" | Out-Null
+Copy-Item -Recurse -LiteralPath 'skills\android-rom-port' -Destination "$env:USERPROFILE\.codex\skills\android-rom-port"
+```
+
+Lệnh trên dành cho lần cài khi chưa có thư mục đích. Khi đã có skill, đối chiếu và cập nhật bản cũ thay vì chạy lệnh sao chép lồng thư mục. Mở lại Codex nếu skill chưa xuất hiện.
+
 Repo GitHub không tự sao lưu EFS, IMEI, dữ liệu người dùng, modem calibration hoặc state riêng của điện thoại. Mỗi máy cần giữ nguyên state của chính nó.

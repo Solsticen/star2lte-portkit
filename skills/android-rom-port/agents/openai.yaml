@@ -1,0 +1,3 @@
+interface:
+  display_name: "Port ROM Android"
+  short_description: "Build, kiểm thử và sửa lỗi ROM Android"
