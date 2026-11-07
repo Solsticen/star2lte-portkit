@@ -23,4 +23,6 @@ git config core.longpaths true
 
 Khôi phục các thư mục đầu vào và khóa ký vào đúng vị trí trong repo. Kiểm tra hash theo các manifest trong `manifests/`, rồi làm theo `README.md`, `VPS-HANDOFF.md` và `firmware/README.md` trên máy Linux build phù hợp. Chạy `python3 tools/portkit.py status --full` trước khi build; trạng thái lỗi cần được xử lý, không sửa manifest để bỏ qua kiểm tra.
 
+Một số script chẩn đoán và đóng gói cũ còn dùng đường dẫn tuyệt đối của VPS hoặc `C:\adb`. Kiểm tra và điều chỉnh các đường dẫn theo máy mới trước khi dùng; các script chẩn đoán có marker thiết bị cũng yêu cầu file marker riêng nêu trên.
+
 Repo GitHub không tự sao lưu EFS, IMEI, dữ liệu người dùng, modem calibration hoặc state riêng của điện thoại. Mỗi máy cần giữ nguyên state của chính nó.
