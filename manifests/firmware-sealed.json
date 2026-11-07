@@ -1,0 +1,167 @@
+{
+  "firmwares": [
+    {
+      "bytes": 19838755719,
+      "csc": "EUX",
+      "file": "EUX-S731BXXU1AYIB-20250925082821.zip",
+      "md5": "676e68b2de2a9d729ab41b3e6e95cf29",
+      "model": "SM-S731B",
+      "payloads": [
+        {
+          "bytes": 20988242043,
+          "crc32": "90ebff1e",
+          "path": "AP_S731BXXU1AYIB_S731BXXU1AYIB_MQB101283391_REV00_user_low_ship_MULTI_CERT_meta_OS16.tar.md5",
+          "sha256": "89fce26965c416038c3724f6b4e79a73e1b02679458c96553036a499b2bbbee5",
+          "tar_md5": "af42cde0532b90909a033d6b71083a40"
+        },
+        {
+          "bytes": 11233393,
+          "crc32": "f8deea09",
+          "path": "BL_S731BXXU1AYIB_S731BXXU1AYIB_MQB101283391_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "dbf46b29e62ecae2ee5cb4842a3f318b301e124fa2faed3a2683adc2dc28c1c6",
+          "tar_md5": "737410a4ff6bd194799238050e644773"
+        },
+        {
+          "bytes": 38727790,
+          "crc32": "85a94e4c",
+          "path": "CP_S731BXXU1AYIB_CP31600420_MQB101283391_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "346ffe85bca4b0b01131fa99430e1585c82ce1efe2dc7429f1a36a74f4233e87",
+          "tar_md5": "f64317c133e825b7bc11ec79dac1f570"
+        },
+        {
+          "bytes": 441108584,
+          "crc32": "e2c8cac5",
+          "path": "CSC_OXM_S731BOXM1AYIB_MQB101283391_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "314274b8082c3c8499f34ce9fb5b479612b070314bbdb6acc39ca85d9e46664b",
+          "tar_md5": "b6401c1ad985f1c355d5d909bd77f277"
+        },
+        {
+          "bytes": 441088109,
+          "crc32": "88b036e1",
+          "path": "HOME_CSC_OXM_S731BOXM1AYIB_MQB101283391_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "0043540041523fb9f210daee652aa6730add138887d76512955fc36c84703346",
+          "tar_md5": "a134008c1e9419f7dbb54c8cfe0830db"
+        },
+        {
+          "bytes": 719,
+          "crc32": "c28d84d4",
+          "path": "_FirmwareInfo_Samfw.com.txt",
+          "sha256": "80daa81f48e8928827f804a34156f9d7cf2df2d7dc6160748d3b4296c674146f"
+        }
+      ],
+      "pda": "S731BXXU1AYIB",
+      "role": "s25fe_core",
+      "sha256": "3ee9c284d35f5fac68d09770fe7df82216053c2bdc0cf3988fd056c525afccf3"
+    },
+    {
+      "bytes": 23686065926,
+      "csc": "EUX",
+      "file": "EUX-S947BXXS4AZHA-20260814073341.zip",
+      "md5": "f69185436672cc97116662e53d9d24e3",
+      "model": "SM-S947B",
+      "payloads": [
+        {
+          "bytes": 19322993,
+          "crc32": "8661f35d",
+          "path": "BL_S947BXXS4AZHA_S947BXXS4AZHA_MQB113378097_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "be7ad2038de4513358d9bf24fc6cf14ad748e8048aff7355579434235d499223",
+          "tar_md5": "90af3f77307e2723800e03211ab9165d"
+        },
+        {
+          "bytes": 14058199163,
+          "crc32": "3977d0a7",
+          "path": "AP_S947BXXS4AZHA_S947BXXS4AZHA_MQB113378097_REV00_user_low_ship_MULTI_CERT_meta_OS16.tar.md5",
+          "sha256": "dc64c1413db568e3e7dccdb26057d9225e48c923aae6e331d9dc2ce6e35c3b4e",
+          "tar_md5": "253f9b38db5898acdb153a4e0a1ffd01"
+        },
+        {
+          "bytes": 86886510,
+          "crc32": "45238487",
+          "path": "CP_S947BXXS4AZHA_CP35881071_MQB113378097_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "205d921a4d625c6d7f8b1ba3a084429891e446d6b95e942b52b9ae9a7d5fdeb4",
+          "tar_md5": "12fe5d7f2c49c94c2b225869581e8d3b"
+        },
+        {
+          "bytes": 461916269,
+          "crc32": "ca9ff87a",
+          "path": "HOME_CSC_OXM_S947BOXM4AZHA_MQB113378097_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "b979c6b61760405512fa39ee8e3068dfcc34553845506a7d9e8aa1c70ddd7421",
+          "tar_md5": "5394dfefd96360cc86af8da299b3dd67"
+        },
+        {
+          "bytes": 461936744,
+          "crc32": "5b48b39f",
+          "path": "CSC_OXM_S947BOXM4AZHA_MQB113378097_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "b932bff5f14793c8f85dabeb6b3e98d7faf274669f60a693742d4d3f2db70b75",
+          "tar_md5": "23a40bf85624fb069619175488d8d445"
+        },
+        {
+          "bytes": 10900244603,
+          "crc32": "57ca3f44",
+          "path": "USERDATA_EUR_S947BXXS4AZHA_S947BXXS4AZHA_MQB113378097_REV00_user_low_ship_MULTI_CERT.tar.md5",
+          "sha256": "5a72a3fb04654d525ca47134db3c5129f482344f47909663aad6a647803ff453",
+          "tar_md5": "5b55b3f29b94ca9fe74279fdb2405fdb"
+        }
+      ],
+      "pda": "S947BXXS4AZHA",
+      "role": "s26plus_feature",
+      "sha256": "6f18ada8f0c596fad493be73238b02b1021078cc0168d806e46fc52716a3397b"
+    },
+    {
+      "bytes": 5060798418,
+      "csc": "PHN",
+      "file": "PHN-G965FXXUHFVG4-20220822172600.zip",
+      "md5": "0d38363c56d0bb0a0da6af6e5af8ecda",
+      "model": "SM-G965F",
+      "payloads": [
+        {
+          "bytes": 4848681150,
+          "crc32": "d081d59c",
+          "path": "AP_G965FXXUHFVG4_CL23733710_QB54197687_REV01_user_low_ship_meta_OS10.tar.md5",
+          "sha256": "c37ad3b015ccd270d9528f4abea2bad2f36e26d204fd06e59da83d4ee8c5e73f",
+          "tar_md5": "d2b155e7a83fa3f6062cb20ff2885198"
+        },
+        {
+          "bytes": 2744497,
+          "crc32": "96f0252d",
+          "path": "BL_G965FXXUHFVG4_CL23733710_QB54197687_REV01_user_low_ship.tar.md5",
+          "sha256": "16179de64983a3182237dc2ba22a2b018e8cf3044fb4cc7f4ad0b6d7f949e1b2",
+          "tar_md5": "c4578b9a65c0c4f1fcccd9090badbeb4"
+        },
+        {
+          "bytes": 26634429,
+          "crc32": "b334c088",
+          "path": "CP_G965FXXUHFVB4_CP21749216_CL23733710_QB49528399_REV01_user_low_ship.tar.md5",
+          "sha256": "59ffd91c8b11a4304cfb1bbf4b34ff00b43c00877e54c4e8ecad577ae7671cdd",
+          "tar_md5": "6878cb556c51ebd2e146029dacebaa50"
+        },
+        {
+          "bytes": 529899708,
+          "crc32": "bdb2fdb9",
+          "path": "CSC_OMC_OXM_G965FOXMHFVB4_CL23733710_QB49528399_REV01_user_low_ship.tar.md5",
+          "sha256": "49cbcc841a95b08d625bea6ec911a534b3a9c75289a71b0cc7a61a2530f9f7b4",
+          "tar_md5": "c3bf815950a8c10b4c62a22160ea01e0"
+        },
+        {
+          "bytes": 529868993,
+          "crc32": "4cefb0d4",
+          "path": "HOME_CSC_OMC_OXM_G965FOXMHFVB4_CL23733710_QB49528399_REV01_user_low_ship.tar.md5",
+          "sha256": "daa676aa6ac50dc599fea73d87f421a19d1c79ffebaf8317071c2884ffe62a19",
+          "tar_md5": "e1461e6cd34f5981eacabb13b48eef75"
+        },
+        {
+          "bytes": 719,
+          "crc32": "c28d84d4",
+          "path": "_FirmwareInfo_Samfw.com.txt",
+          "sha256": "80daa81f48e8928827f804a34156f9d7cf2df2d7dc6160748d3b4296c674146f"
+        }
+      ],
+      "pda": "G965FXXUHFVG4",
+      "role": "star2lte_target",
+      "sha256": "c7d8acead4b765b555cfea40a9c369029fea26a677f8b62ab75f2a3205fac4e6"
+    }
+  ],
+  "note": "Outer MD5/SHA-256 plus ZIP CRC, member SHA-256 and embedded Odin TAR MD5 identify the exact firmware archives used by this build.",
+  "schema": 2,
+  "sealed_at_unix": 1790743140
+}

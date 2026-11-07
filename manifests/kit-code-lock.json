@@ -1,0 +1,221 @@
+{
+  "files": [
+    {
+      "bytes": 11060,
+      "path": "README.md",
+      "sha256": "69d3810405ec8c8f8ca61ced579dab28840ee53c783d7da9d0ba812984b6c429"
+    },
+    {
+      "bytes": 2917,
+      "path": "STATUS.md",
+      "sha256": "53d23745b4932d65ae04606f248562d401a082e829173419e8aa3a84033b700f"
+    },
+    {
+      "bytes": 4488,
+      "path": "VPS-HANDOFF.md",
+      "sha256": "9e6da6090aa692fc9a82e3915a4d3ecb4720e18638eebe80ea91011232ac19ed"
+    },
+    {
+      "bytes": 1758,
+      "path": "config/project.env",
+      "sha256": "af48489a76b68860358c5909057d25df95d65e08ebdb53c5d8e3507b63eb3783"
+    },
+    {
+      "bytes": 2763,
+      "path": "firmware/README.md",
+      "sha256": "6b1dc5678955e357cefc2a3b086d3b7a2660de5904c5eda881da5604106d1976"
+    },
+    {
+      "bytes": 751,
+      "path": "manifests/asset-lock.json",
+      "sha256": "e870ab4a31f8d93aba766ea46b860452f7a279abe1cd4b62754499a76887eb10"
+    },
+    {
+      "bytes": 1379,
+      "path": "manifests/feature-pack-policy.json",
+      "sha256": "46c6aef38f27c010bee4b5566f6034f4a71ee4183adeb781aa7a82367b41810c"
+    },
+    {
+      "bytes": 2233,
+      "path": "manifests/firmware-lock.json",
+      "sha256": "682a56f4b89c4d3def237a87b42d9bed9d803308e1a276b191bd4fbef9e07b93"
+    },
+    {
+      "bytes": 629,
+      "path": "manifests/signing-key.json",
+      "sha256": "dcf231d14eef6b0c9b562c14a7320f747a8426462225c62c3cc3e4145fc95719"
+    },
+    {
+      "bytes": 7164,
+      "path": "manifests/source-lock.json",
+      "sha256": "40fa1d8e5ee193323f612141009e1d7eefe0df9400cd72bbd9e911c449abdae3"
+    },
+    {
+      "bytes": 1711,
+      "path": "overlay/external/android-tools/patches/adb/0029-adb-avoid-Abseil-logging-macro-collisions.patch",
+      "sha256": "0892d2d03fc00a9a8e020277ad2c51db42f322cbe6c7a36a5a5d7e96fc4a715f"
+    },
+    {
+      "bytes": 2402,
+      "path": "overlay/external/android-tools/patches/adb/0030-adb-restore-logging-macros-after-protobuf.patch",
+      "sha256": "d402aa904c199eb2a262687143a4105fe7dc2adaabf7639508f00fa771a05a54"
+    },
+    {
+      "bytes": 15810,
+      "path": "overlay/platform/exynos9810/tools/patch_semwifi_p2p_callback.py",
+      "sha256": "db095a9ad9afdeccf36ea5db7a16f30e5d05765d1cbb4620ed36aca511cee5d4"
+    },
+    {
+      "bytes": 611,
+      "path": "overlay/unica/configs/essi_s25fe_s26.sh",
+      "sha256": "2bc4d6638d57536f84fea5b3cb000f94136a986b39d583a9853bb371e693eff5"
+    },
+    {
+      "bytes": 120,
+      "path": "overlay/unica/mods/zzzzzz_s26_feature_pack/allowlist.tsv",
+      "sha256": "9530541907eefddc2e0df06313ad27a49c2e9f0d5ff0f28c1e185a0ce3eb0ae8"
+    },
+    {
+      "bytes": 1684,
+      "path": "overlay/unica/mods/zzzzzz_s26_feature_pack/customize.sh",
+      "sha256": "1cca1392896c5b481f047cea4eff18bf743040aafbd4a0d2ff6026b7a40d5e25"
+    },
+    {
+      "bytes": 176,
+      "path": "overlay/unica/mods/zzzzzz_s26_feature_pack/module.prop",
+      "sha256": "cecc6920a6b0f0b188468d279f61994b2e3692f70244cfbb2912c2471e575ba1"
+    },
+    {
+      "bytes": 1550,
+      "path": "overlay/unica/mods/zzzzzzz_s26_identity/customize.sh",
+      "sha256": "365e8459cc01af24d127b9abdd1bd5c9d2250b5199674172e2aff282e5eb581f"
+    },
+    {
+      "bytes": 175,
+      "path": "overlay/unica/mods/zzzzzzz_s26_identity/module.prop",
+      "sha256": "40098257a2900ec4e56899efa6216db70ea59881e751d55681bf1ac6d63bb619"
+    },
+    {
+      "bytes": 1450,
+      "path": "overlay/unica/mods/zzzzzzzz_phonefarm_adb/customize.sh",
+      "sha256": "2d9cdc5970256992975e5825241687af06cf087e7d114aa20a3a6483c148c7ef"
+    },
+    {
+      "bytes": 174,
+      "path": "overlay/unica/mods/zzzzzzzz_phonefarm_adb/module.prop",
+      "sha256": "693f5e9f272f348535b27226deba869a22159a17775b3e6839a99782f9008e26"
+    },
+    {
+      "bytes": 1796,
+      "path": "overlay/unica/mods/zzzzzzzzz_trust_finalize/customize.sh",
+      "sha256": "a0c6d60f6dd18f2833b694bf3e2d138af6b38ae53a3790f3bcaab416f425605c"
+    },
+    {
+      "bytes": 177,
+      "path": "overlay/unica/mods/zzzzzzzzz_trust_finalize/module.prop",
+      "sha256": "4a2703cd5e14073ba342c7ec755f281e2df91798378cacdbf21772e48ea17efa"
+    },
+    {
+      "bytes": 2394,
+      "path": "scripts/00-preflight.sh",
+      "sha256": "dfdc9f51c938f6745670ca4b735229f7fcaff8614733a112e816d194a6f57e81"
+    },
+    {
+      "bytes": 5225,
+      "path": "scripts/01-prepare-source.sh",
+      "sha256": "4f21898ce4558b156c8e859da4e04347f94c45a93d45ab7cb5b63d22dcbaafe5"
+    },
+    {
+      "bytes": 1148,
+      "path": "scripts/02-bootstrap-cachyos.sh",
+      "sha256": "92ebce8c05c7248c81bab47758a76fa08ab34a471d2d3b26865571f772fdcc64"
+    },
+    {
+      "bytes": 265,
+      "path": "scripts/02-bootstrap-host.sh",
+      "sha256": "7e706f3f8c0fa0091d7682b92cafdd358f7effe8fb6bff9e4533400b29e25d20"
+    },
+    {
+      "bytes": 894,
+      "path": "scripts/02-bootstrap-ubuntu.sh",
+      "sha256": "440003ef8ee1672af45dfd508b2e61080298304c6bab5728a3b0a83f5e7d2bc5"
+    },
+    {
+      "bytes": 3171,
+      "path": "scripts/03-build-dependencies.sh",
+      "sha256": "023d58772f054368e1cd611b005d6d361ad0f4d193d72c5f1a1ffa1378aaa7cd"
+    },
+    {
+      "bytes": 274,
+      "path": "scripts/04-seed-firmware.sh",
+      "sha256": "20e7feea28ccb070595b1d04fd287515f9beffed5496dd825c667fd9d5e0b452"
+    },
+    {
+      "bytes": 661,
+      "path": "scripts/05-extract-inventory.sh",
+      "sha256": "40bce36d21e2144f9c22ef2e70026954c6a6f2b0fd8948a7fe354f1564ff30f8"
+    },
+    {
+      "bytes": 3142,
+      "path": "scripts/06-build-rom.sh",
+      "sha256": "ccdc3b16f0cda8716f97c120767b4f31b23398631742b75c1fefca21a0a37f97"
+    },
+    {
+      "bytes": 1796,
+      "path": "scripts/generate-ota-key.ps1",
+      "sha256": "35fbdae31f1cf6d7e4c9d251452da6cab334bb0859fc570f054f7ecff4263240"
+    },
+    {
+      "bytes": 3401,
+      "path": "scripts/lib.sh",
+      "sha256": "3f531d25fbf7f43cf466230b48df655b4a7c96915c0fea9ccd836359224af535"
+    },
+    {
+      "bytes": 705,
+      "path": "scripts/run.sh",
+      "sha256": "b372684631be83e377f24aac4c315d5e2a077ee94ee07685e2449d480ead72fb"
+    },
+    {
+      "bytes": 329,
+      "path": "status.ps1",
+      "sha256": "56c7b3ecfd7d804bda250245e9f6f75d6fa1e342ef77935bfc6e1552f07ed0b4"
+    },
+    {
+      "bytes": 2590,
+      "path": "tools/ApkSignerDigest.java",
+      "sha256": "9eb35e9b0f0d620d2b1e0d766172695582838fe6268057cc9caeae779fdb24bd"
+    },
+    {
+      "bytes": 3244,
+      "path": "tools/create_deterministic_tar.py",
+      "sha256": "b4015b60fcf905592b7ff4fd68e991061933e6fa2c0bf5b48beaf87a41036463"
+    },
+    {
+      "bytes": 3784,
+      "path": "tools/create_recursive_git_archive.py",
+      "sha256": "f09450a4cc285a50389519b0a1d98d35556edf1de94ab8359e33caf2329697a4"
+    },
+    {
+      "bytes": 2088,
+      "path": "tools/import_bundle_snapshot.py",
+      "sha256": "6a8efb800ccd8a14f75bc74985ef51b404ca18e7bc6bc04f91c5f2e97565d553"
+    },
+    {
+      "bytes": 108107,
+      "path": "tools/portkit.py",
+      "sha256": "c27fda1b6c663e947b4bf0eec478480ccda030cac9a83daf419b2c807c3ea645"
+    },
+    {
+      "bytes": 5355,
+      "path": "tools/restore_recursive_git_snapshot.py",
+      "sha256": "5663f59811164888dbc90dc97ecc112ce66f570f788403178c838d0419aa5639"
+    },
+    {
+      "bytes": 3083,
+      "path": "tools/verify_lfs_checkout.py",
+      "sha256": "9e22dbe5f89ada670080ffb585e6d6ee2d0caff5a90caaaedc258829ec1f93ca"
+    }
+  ],
+  "schema": 1,
+  "scope": "Build scripts, policies, manifests, overlays and handoff documentation"
+}

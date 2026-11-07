@@ -1,0 +1,15 @@
+# Start as soon as zygote starts, before the alternative-permissions setup page.
+service portkit_ab_default /system/bin/sh /system/etc/portkit/autoblocker-default-off.sh
+    class core
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    disabled
+    oneshot
+
+on property:init.svc.zygote=running
+    start portkit_ab_default
+
+# Retry opportunity on boot; the helper always preserves existing selections.
+on property:sys.boot_completed=1
+    start portkit_ab_default

@@ -1,0 +1,233 @@
+{
+  "status": "BASIC_EXYNOS_AVC_HARDWARE_DECODE_VERIFIED",
+  "files": {
+    "libEGL.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libEGL.so",
+      "sha256": "6ee7949e763a4abba1c80fe7ed7e229b3e8f15127d992578e03caf53243819e0",
+      "size": 221635,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libgraphicsenv.so",
+        "libnativewindow.so",
+        "libvndksupport.so",
+        "android.hardware.configstore@1.0.so",
+        "android.hardware.configstore-utils.so",
+        "libbase.so",
+        "libhidlbase.so",
+        "libnativebridge_lazy.so",
+        "libnativeloader_lazy.so",
+        "libutils.so",
+        "libSurfaceFlingerProp.so",
+        "libunwindstack.so",
+        "libutilscallstack.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libgraphicsenv.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libgraphicsenv.so",
+      "sha256": "026ec8a01290fcfdcfee9ece37e8c80b85eac1bf09e251b27bea9486fa49012b",
+      "size": 41735,
+      "needed": [
+        "libbase.so",
+        "libbinder.so",
+        "libcutils.so",
+        "libdl_android.so",
+        "liblog.so",
+        "libutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.configstore@1.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.configstore@1.0.so",
+      "sha256": "21653e6f0b1d5dcedc7a67c834747d605ca95adb8c0777a6b5d08f0fecf6ce5a",
+      "size": 110183,
+      "needed": [
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.configstore-utils.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.configstore-utils.so",
+      "sha256": "5f5ab70d0fe2bee0157cf01f6f4b8d8dfe770ddde2b40cd50a7ddd07cc4cdfed",
+      "size": 11123,
+      "needed": [
+        "android.hardware.configstore@1.0.so",
+        "android.hardware.configstore@1.1.so",
+        "libbase.so",
+        "libhidlbase.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.configstore@1.1.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.configstore@1.1.so",
+      "sha256": "b97b29b1a5abb7543d0e370eb43704cc76dc25eeebd954917af5997bb78708e2",
+      "size": 86235,
+      "needed": [
+        "android.hardware.configstore@1.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libnativebridge_lazy.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libnativebridge_lazy.so",
+      "sha256": "9179dcca8360d29532c6034671a60349c233e7b51e5d8fab3b1405d184483223",
+      "size": 4519,
+      "needed": [
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libnativeloader_lazy.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libnativeloader_lazy.so",
+      "sha256": "182cf12716788f835e0486a7768a6f4d1f5ae75acedf73838607a8a7df5d85eb",
+      "size": 4471,
+      "needed": [
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libSurfaceFlingerProp.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libSurfaceFlingerProp.so",
+      "sha256": "9f4f11278f3da62d9d182446b20a5c48f7ee6c03951fec1ad269688cf246322c",
+      "size": 64503,
+      "needed": [
+        "android.hardware.configstore-utils.so",
+        "android.hardware.configstore@1.0.so",
+        "android.hardware.configstore@1.1.so",
+        "android.hardware.graphics.common@1.2.so",
+        "libhidlbase.so",
+        "libui.so",
+        "libutils.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libunwindstack.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libunwindstack.so",
+      "sha256": "cff71e24d8e50316644c9cc69cee51b29f2d933e276bc452dce89da219d7b15c",
+      "size": 545191,
+      "needed": [
+        "libbase.so",
+        "liblog.so",
+        "liblzma.so",
+        "libz.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "liblzma.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/liblzma.so",
+      "sha256": "c8a07afad16e8fe1d47c9447030e15572071fcdfbd7bf0c88dca18760fa38439",
+      "size": 114535,
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libutilscallstack.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libutilscallstack.so",
+      "sha256": "673ed92a01174448d23d7c0be355c182dce4c9c52aa12967dfbc1f5a2675622d",
+      "size": 18259,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libutils.so",
+        "libunwindstack.so",
+        "libvndksupport.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libGLESv1_CM.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libGLESv1_CM.so",
+      "sha256": "7b8abe7777aff82e6b1105dca55624eb4f2f8f5d1d0dfa00cebd89934bfe864a",
+      "size": 22803,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libEGL.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libGLESv2.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libGLESv2.so",
+      "sha256": "d46ecad1c3323530dff05106fb38731cb3585457853d1c4340ed8d4c023838cd",
+      "size": 67547,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libEGL.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libGLESv3.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libGLESv3.so",
+      "sha256": "56757cf517af3d15a561bb0ba373649689cfbf48e7db76a536b1e05e443e74d8",
+      "size": 67547,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libEGL.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    }
+  },
+  "config_sha256": "41c14cf5eb556c3ab8cba39d2a4a5a026218b218357fa8f8eb6b79026a4b1459",
+  "manifest_sha256": "f3cd3d7cd871562b57d59c71e73c929e5b1d2dcdedcdf5fafa138153ceb2d472",
+  "scope": "Four genuine public NDK EGL/GLES exports into existing system namespace; no private service, AIDL or TA ACL changes",
+  "device_evidence": "omx-exynos-avc-decode-trial.txt",
+  "decoder": "OMX.Exynos.avc.dec",
+  "sample": "H264 baseline320x240/12frames",
+  "output_frames": 12,
+  "output_crc32": 1462296524,
+  "decoder_reports_hardware": true,
+  "limitations": [
+    "Other codecs, secure DRM, encode and sustained playback not tested"
+  ],
+  "no_TA_or_private_service_ACL_changes": true
+}

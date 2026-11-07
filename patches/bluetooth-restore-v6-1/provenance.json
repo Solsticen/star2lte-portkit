@@ -1,0 +1,100 @@
+{
+  "revision": "BLUETOOTH_V6_1_CANDIDATE",
+  "base_release_sha256": "b229ea6a5f2d83836697b7e40a2bfebbeaf868532235da1084873188b1424851",
+  "source_payloads": [
+    {
+      "path": "vendor/etc/init/android.hardware.bluetooth@1.0-service.rc",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/vendor__etc__init__android.hardware.bluetooth@1.0-service.rc",
+      "sha256": "d34d53b9ac36d0116a1c0d28df6d87e26056bb448a0e80a497b49b1f3f1afe2b"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest.xml",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/vendor__etc__vintf__manifest.xml",
+      "sha256": "2dac3fce5e7c86a55e9f3df1ddfda44eafe023abed1986c76f21d309ec540eaa"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/bluetooth_audio.xml",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/vendor__etc__vintf__manifest__bluetooth_audio.xml",
+      "sha256": "2be555f9e8ad4a18202765185ed9d93b3aae14940bc6493bd36713a811a48256"
+    },
+    {
+      "path": "system/etc/permissions/portkit-phonefarm-unsupported.xml",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/system__etc__permissions__portkit-phonefarm-unsupported.xml",
+      "sha256": "72bd551be92c36d29194f011b89a40a91e2471493518f96534e93370b8177a83"
+    },
+    {
+      "path": "system/etc/portkit/phonefarm-consumers.sh",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/system__etc__portkit__phonefarm-consumers.sh",
+      "sha256": "8092cc1b7253076723d553745f244526e5bef76e32647325f11e62b231d405be"
+    },
+    {
+      "path": "system/framework/semwifi-service.jar",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/system__framework__semwifi-service.jar",
+      "sha256": "fc47007df1c47d366cf1eb90cf53a978662e75f39006ea232439eb2dc8d351f7"
+    },
+    {
+      "path": "system/lib64/libbluetooth_jni.so",
+      "source": "outputs/bluetooth-restore-20261008/patch-v6/native.gz.00..06",
+      "sha256": "0552f948eae808003c66e04d760153a490ee787823cf28506804934bd0aa7c0d",
+      "gzip_sha256": "b7e48d9d446589426a0bd031eee534268c6ba02442f6c3d4b6794b61ef0352c5"
+    },
+    {
+      "path": "product/overlay/PhonefarmBluetoothDefaults.apk",
+      "source": "port-kit/patches/bluetooth-restore-v5/payload/product__overlay__PhonefarmBluetoothDefaults.apk",
+      "sha256": "03c2d47636b86450f21bf3c363a23e9479c8008058f735b63ea5e7519d82729f"
+    },
+    {
+      "path": "system/lib64/libportkit_btstore.so",
+      "source": "outputs/bluetooth-restore-20261008/patch-v6-1/libportkit_btstore.so",
+      "sha256": "f8f84453e625f846a4d19dd847dfd8f37a538e4660630d4a35030968b824f801"
+    }
+  ],
+  "storage_build": {
+    "source_path": "port-kit/native/bluetooth-key-store/BtKeyStorage.cpp",
+    "source_sha256": "e50d3ece19ad99b03f90fbe7636deab5f9a47d346b9ce0eafd106ace6da6a040",
+    "build_script_sha256": "bfd6603c6176775312f6a0bbfb15ce76253963bd40287038c13e7cbd58e726a7",
+    "build_lock_sha256": "1d05fdfbba724e372fea469c11d1c1b35774d683bcc05097384c0d5ef166cf98",
+    "native_v5_sha256": "03d60ed52c8f52671309903962427ef2311119b462d9660661008cfa02ff7d89",
+    "native_after_sha256": "0552f948eae808003c66e04d760153a490ee787823cf28506804934bd0aa7c0d",
+    "adapter_sha256": "f8f84453e625f846a4d19dd847dfd8f37a538e4660630d4a35030968b824f801",
+    "adapter_size": 24088,
+    "adapter_needed": [
+      "libdl.so",
+      "liblog.so",
+      "libm.so",
+      "libc.so"
+    ],
+    "executable_sections_unchanged": true,
+    "renamed_private_imports": {
+      "_ZN18VaultKeeperManager11getInstanceEv": "_ZN12BtKeyStorage11getInstanceEv",
+      "_ZN18VaultKeeperManager12freeInstanceEv": "_ZN12BtKeyStorage12freeInstanceEv",
+      "_ZN18VaultKeeperManager4readEiPcPi": "_ZN12BtKeyStorage4readEiPcPi",
+      "_ZN18VaultKeeperManager5writeEiPci": "_ZN12BtKeyStorage5writeEiPci"
+    },
+    "native_read_buffer_contract_audit": "PASS_PINNED_SLOT2_MALLOC32_OUTPUT_LENGTH0",
+    "toolchain": "official Android NDK r30 aarch64-linux-android28-clang++",
+    "toolchain_archive_sha1": "5107f898313790e449e87eee2183d9a20602dee9",
+    "toolchain_archive_url": "https://dl.google.com/android/repository/android-ndk-r30-linux.zip",
+    "no_registered_vaultkeeper_service": true,
+    "no_protected_device_state_payload": true
+  },
+  "payload_count": 9,
+  "device_state_or_keys_included": false,
+  "phone_logs_or_disposable_probes_included": false,
+  "build_images_or_zip_created": false,
+  "qualification": {
+    "G965F": "PROTECTED_KEY_NEW_BOND_REBOOT_ECHO_15MIN_SOAK_OFF_ON_PERSISTENCE_AND_CURRENT_SHOPEE_PLAY_LISTING_PASS_IN_PLACE_ONLY",
+    "G965N": "NOT_RUN"
+  },
+  "runtime_gates": {
+    "authenticated_key_reopen": "PASS_G965F_LEVEL1_NON_EXPORTABLE",
+    "new_owned_peer_bond": "PASS_G965F_10_TO_12",
+    "secure_rfcomm_echo": "PASS_G965F_AND_OWNED_S10",
+    "post_reboot_bond_and_echo": "PASS_G965F_READ_ONLY_BOND_STATE12_AND_BOTH_PEER_ECHO",
+    "on_soak_15_minutes": "PASS_G965F_915S_59_SAMPLES_STABLE_PIDS_NO_CRASH_OR_TARGETED_ERRORS_ENFORCING",
+    "off_default_and_choice_persistence": "PASS_EXISTING_G965F_ON_AND_OFF_CHOICES_AND_BOND_PERSIST_FRESH_DEFAULT_NOT_RUN",
+    "fresh_flash": "NOT_RUN",
+    "G965N": "NOT_RUN",
+    "current_shopee_play_listing": "PASS_UPDATE_AVAILABLE_INCOMPATIBLE_BANNER_ABSENT_EXISTING_APP_DATA_RETAINED"
+  }
+}

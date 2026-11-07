@@ -1,0 +1,69 @@
+{
+  "status": "LOCAL_SOURCE_AND_CHECK_ONLY_GUARDS_PASS",
+  "payload_hashes_and_sizes_verified": 9,
+  "B229_before_hashes_preserved": true,
+  "unchanged_guards_preserved": true,
+  "python_syntax": "PASS",
+  "cases": [
+    {
+      "case": "V6.1 full-inventory fixture check-only",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "V5 candidate refused as V6.1 migration input",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Wrong affected inventory rejected before write",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Wrong unrelated file inventory rejected before write",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Staging refuses stale inventory before creating output",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Malformed metadata row rejected before write",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Unexpected state entry excluded from payload",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Corrupt adapter payload rejected",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Unknown revision refused",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "Frozen B229 target denied",
+      "result": "PASS",
+      "fixture_unchanged": true
+    },
+    {
+      "case": "V5 exact eight-file revision still accepted",
+      "result": "PASS",
+      "fixture_unchanged": true
+    }
+  ],
+  "limits": [
+    "Fixture tests use genuine OS payload bytes and synthetic unchanged-guard files.",
+    "No Linux ownership or SELinux xattr application, actual B229 clone, images or ZIP were executed."
+  ],
+  "source_plan_sha256": "71b32629313ac9d6de62505ce700a321e83ecb1fb82208c1a234252f11cad1fb"
+}

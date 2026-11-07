@@ -1,0 +1,5 @@
+id=s26_identity
+name=S26+ public identity
+author=port-kit
+description=Publishes the exact extracted S26+ system identity while preserving Exynos9810 vendor and HAL identity.
+

@@ -1,0 +1,15 @@
+# S25 FE GPIS expects SurfaceFlinger in a writable child cpuset.  The Exynos9810
+# kernel deliberately keeps the root cpuset CPU mask read-only.
+on init
+    mkdir /dev/cpuset/sf
+    copy /dev/cpuset/cpus /dev/cpuset/sf/cpus
+    copy /dev/cpuset/mems /dev/cpuset/sf/mems
+    chown system system /dev/cpuset/sf
+    chown system system /dev/cpuset/sf/tasks
+    chown system system /dev/cpuset/sf/cgroup.procs
+    chown system system /dev/cpuset/sf/cpus
+    chown system system /dev/cpuset/sf/mems
+    chmod 0664 /dev/cpuset/sf/tasks
+    chmod 0664 /dev/cpuset/sf/cgroup.procs
+    chmod 0664 /dev/cpuset/sf/cpus
+    chmod 0664 /dev/cpuset/sf/mems

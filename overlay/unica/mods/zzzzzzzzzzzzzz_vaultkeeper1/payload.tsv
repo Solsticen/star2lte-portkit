@@ -1,0 +1,12 @@
+system|system/system/lib64/libvkjni.so|system/lib64/libvkjni.so|fbfe31c574e142069f00a6ee5ba27c6b6ad7a5b3f1321f9638e09f9300cd5fb6|0644|u:object_r:system_lib_file:s0
+system|system/system/lib64/hw/vaultkeeper1/libvkmanager_s9.so|system/lib64/hw/vaultkeeper1/libvkmanager_s9.so|b5f33151916f1ab27d6bf91cf215c35ed76360df92de4cec2c525b282829a9cf|0644|u:object_r:system_lib_file:s0
+system|system/system/lib64/hw/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so|system/lib64/hw/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so|478a198d3d219f1a60ca52330a7db5700e44567d6a546b81ec90ffc4ab746d9e|0644|u:object_r:system_lib_file:s0
+vendor|vendor/bin/vaultkeeperd|vendor/bin/vaultkeeperd|77ce05ea55236bcc1e7bab03d8b4aa3ecd610c22a2763151df83b3052ebe7c4f|0755|u:object_r:vaultkeeperd_exec:s0
+vendor|vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service|vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service|88afb2898954d1aafa074a18875c74cdff1f4a434a9f165752e2de5ef5d122c9|0755|u:object_r:vaultkeeperd_exec:s0
+vendor|vendor/lib64/vaultkeeper1/libvkmanager_vendor.so|vendor/lib64/vaultkeeper1/libvkmanager_vendor.so|b0a06ebfa446c9332d5fadfe353471819af4b73e73ceff4acef029176c27cced|0644|u:object_r:vendor_file:s0
+vendor|vendor/lib64/vaultkeeper1/libvkservice.so|vendor/lib64/vaultkeeper1/libvkservice.so|33636c789ae22f5cd83018d66ce713adc0997ff581c2bd0ae73ac98206a73d27|0644|u:object_r:vendor_file:s0
+vendor|vendor/lib64/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so|vendor/lib64/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so|4a3b417d00d52166d3b270ea8dfa5a15a7a2a514daa15c87635cf36065e0112f|0644|u:object_r:vendor_file:s0
+vendor|vendor/lib64/vaultkeeper1/libdsms_vendor.so|vendor/lib64/vaultkeeper1/libdsms_vendor.so|1931f39bdd9d7eb5b18b1a32b69073f1d887ce8992e8ac0bd145774436b24d47|0644|u:object_r:vendor_file:s0
+vendor|vendor/lib64/vaultkeeper1/libMcClient.so|vendor/lib64/vaultkeeper1/libMcClient.so|62517d90aa11d8d80b6038655befa36b6ef4612bc53aee574f87e3fd48ef9e0e|0644|u:object_r:vendor_file:s0
+vendor|vendor/etc/init/vaultkeeper_common.rc|vendor/etc/init/vaultkeeper_common.rc|3dfef6de357c2da57c6fd2d111d8abc033ad9f2734d35c3991701f6904391c93|0644|u:object_r:vendor_configs_file:s0
+vendor|vendor/etc/vintf/manifest/vaultkeeper_manifest.xml|vendor/etc/vintf/manifest/vaultkeeper_manifest.xml|c7d9959d8451969ecb1b8fc6f0573d3ee0c7fa0d3e489d3be916b1815bd61a22|0644|u:object_r:vendor_configs_file:s0

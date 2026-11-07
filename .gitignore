@@ -1,0 +1,47 @@
+# Build inputs and outputs are stored and restored separately.
+/cache/
+/assets/
+/workspace/
+/firmware/*
+!/firmware/README.md
+/generated/*
+!/generated/.gitkeep
+/artifacts/
+/logs/
+
+# Compiled payloads are not part of the source-only backup.
+*.apk
+*.jar
+*.so
+*.dex
+*.bin
+*.img
+*.zip
+*.tar
+*.gz
+*.xz
+*.dat
+*.a
+*.o
+/overlay/unica/mods/zzzzzzzzzzzz_keymaster3/runpath-elfs/bin/hw/android.hardware.keymaster@3.0-service
+/overlay/unica/mods/zzzzzzzzzzzzzz_vaultkeeper1/payload/vendor/bin/vaultkeeperd
+/overlay/unica/mods/zzzzzzzzzzzzzz_vaultkeeper1/payload/vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service
+/overlay/unica/mods/zzzzzzzzzzzzzzzzzzzzzzzz_phonefarm_consistency/payload/vendor__etc__selinux__precompiled_sepolicy
+
+# Preserve the public OTA certificate but never commit the private signer.
+/private/*
+!/private/ota/
+/private/ota/*
+!/private/ota/portkit_ota.x509.pem
+!/private/ota/portkit_ota.x509.pem.sha256
+
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Other detected compiled payloads, listed by exact path.
+/overlay/unica/mods/zzzzzzzzzzzz_keymaster3/runpath-elfs/bin/hw/android.hardware.keymaster@3.0-service
+/overlay/unica/mods/zzzzzzzzzzzzzz_vaultkeeper1/payload/vendor/bin/vaultkeeperd
+/overlay/unica/mods/zzzzzzzzzzzzzz_vaultkeeper1/payload/vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service
+/overlay/unica/mods/zzzzzzzzzzzzzzzzzzzzzzzz_phonefarm_consistency/payload/vendor__etc__selinux__precompiled_sepolicy

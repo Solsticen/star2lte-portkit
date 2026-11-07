@@ -1,0 +1,3 @@
+# Temporary early boot diagnostics; remove before release.
+on post-fs
+# Phonefarm: backend disabled by design

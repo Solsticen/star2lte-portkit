@@ -1,0 +1,5 @@
+id=phonefarm_adb
+name=USB phone-farm ADB contract
+author=port-kit
+description=Starts authenticated-free USB ADB at boot and permits adb root without opening a TCP listener.
+

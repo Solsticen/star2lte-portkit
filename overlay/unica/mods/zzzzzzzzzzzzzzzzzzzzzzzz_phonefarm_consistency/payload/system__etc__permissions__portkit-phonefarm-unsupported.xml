@@ -1,0 +1,26 @@
+<permissions>
+  <unavailable-feature name="android.hardware.biometrics.face"/>
+  <unavailable-feature name="android.hardware.bluetooth"/>
+  <unavailable-feature name="android.hardware.bluetooth_le"/>
+  <unavailable-feature name="android.hardware.telephony"/>
+  <unavailable-feature name="android.hardware.telephony.cdma"/>
+  <unavailable-feature name="android.hardware.telephony.gsm"/>
+  <unavailable-feature name="android.hardware.telephony.calling"/>
+  <unavailable-feature name="android.hardware.telephony.data"/>
+  <unavailable-feature name="android.hardware.telephony.messaging"/>
+  <unavailable-feature name="android.hardware.telephony.radio.access"/>
+  <unavailable-feature name="android.hardware.telephony.subscription"/>
+  <unavailable-feature name="android.hardware.telephony.ims"/>
+  <unavailable-feature name="android.software.telecom"/>
+  <unavailable-feature name="android.hardware.nfc.ese"/>
+  <unavailable-feature name="com.samsung.android.knox.securefolder"/>
+  <unavailable-feature name="com.samsung.feature.knoxmatrix"/>
+  <unavailable-feature name="com.samsung.android.knox.knoxmatrix"/>
+  <unavailable-feature name="android.hardware.telephony.ims.singlereg"/>
+  <unavailable-feature name="android.hardware.nfc.uicc"/>
+  <unavailable-feature name="android.hardware.se.omapi.ese"/>
+  <unavailable-feature name="android.hardware.se.omapi.uicc"/>
+  <unavailable-feature name="com.google.android.feature.AICORE_SLSI"/>
+  <unavailable-feature name="com.google.android.feature.AICORE_SLSI_S5E9945"/>
+  <unavailable-feature name="android.hardware.hardware_keystore"/>
+</permissions>

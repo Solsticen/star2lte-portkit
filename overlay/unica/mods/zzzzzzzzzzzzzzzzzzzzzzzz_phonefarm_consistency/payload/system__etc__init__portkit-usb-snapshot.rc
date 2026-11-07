@@ -1,0 +1,3 @@
+# Temporary diagnostic; excluded from release overlays.
+on boot
+# Phonefarm: backend disabled by design

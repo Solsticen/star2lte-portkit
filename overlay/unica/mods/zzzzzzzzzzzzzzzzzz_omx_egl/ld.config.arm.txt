@@ -1,0 +1,50 @@
+# Diagnostic namespaces for legacy ARM vendor code; the ARM64 linker is unchanged.
+dir.vendor = /vendor/bin
+dir.vendor = /odm/bin
+dir.system = /system/bin
+dir.system = /system_ext/bin
+dir.system = /product/bin
+
+[vendor]
+additional.namespaces = runtime,vndk,system
+namespace.default.isolated = true
+namespace.default.search.paths = /odm/lib:/odm/lib/hw:/vendor/lib:/vendor/lib/hw
+namespace.default.permitted.paths = /odm:/vendor
+namespace.default.links = runtime,vndk,system
+namespace.default.link.runtime.shared_libs = libc.so:libm.so:libdl.so:libdl_android.so
+namespace.default.link.vndk.allow_all_shared_libs = true
+namespace.default.link.system.shared_libs = libbinder_ndk.so:liblog.so:libz.so:libnativewindow.so:libsync.so:libvndksupport.so:libcgrouprc.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so
+namespace.runtime.isolated = true
+namespace.runtime.search.paths = /system/lib/native32
+namespace.runtime.permitted.paths = /system/lib/native32
+namespace.vndk.isolated = true
+namespace.vndk.search.paths = /vendor/lib/vndk:/apex/com.android.vndk.v33/lib:/apex/com.android.vndk.v33/lib/hw
+namespace.vndk.permitted.paths = /vendor/lib/vndk:/apex/com.android.vndk.v33/lib
+namespace.vndk.links = runtime,default,system
+namespace.vndk.link.runtime.shared_libs = libc.so:libm.so:libdl.so:libdl_android.so
+namespace.vndk.link.default.allow_all_shared_libs = true
+namespace.vndk.link.system.shared_libs = libbinder_ndk.so:liblog.so:libz.so:libnativewindow.so:libsync.so:libvndksupport.so:libcgrouprc.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so
+namespace.system.isolated = true
+namespace.system.search.paths = /system/lib/native32:/system/lib
+namespace.system.permitted.paths = /system/lib
+namespace.system.links = runtime,vndk
+namespace.system.link.runtime.shared_libs = libc.so:libm.so:libdl.so:libdl_android.so
+namespace.system.link.vndk.shared_libs = libhidlbase.so:libhardware.so
+
+[system]
+additional.namespaces = runtime,vndk
+namespace.default.isolated = true
+namespace.default.search.paths = /system/lib/native32:/system/lib:/system_ext/lib:/product/lib
+namespace.default.permitted.paths = /system:/system_ext:/product:/apex
+namespace.default.links = runtime,vndk
+namespace.default.link.runtime.shared_libs = libc.so:libm.so:libdl.so:libdl_android.so
+namespace.default.link.vndk.allow_all_shared_libs = true
+namespace.runtime.isolated = true
+namespace.runtime.search.paths = /system/lib/native32
+namespace.runtime.permitted.paths = /system/lib/native32
+namespace.vndk.isolated = true
+namespace.vndk.search.paths = /vendor/lib/vndk:/apex/com.android.vndk.v33/lib:/apex/com.android.vndk.v33/lib/hw
+namespace.vndk.permitted.paths = /vendor/lib/vndk:/apex/com.android.vndk.v33/lib
+namespace.vndk.links = runtime,default
+namespace.vndk.link.runtime.shared_libs = libc.so:libm.so:libdl.so:libdl_android.so
+namespace.vndk.link.default.allow_all_shared_libs = true

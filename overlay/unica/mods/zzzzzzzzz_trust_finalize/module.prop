@@ -1,0 +1,4 @@
+id=portkit_trust_finalize
+name=Port-kit trust finalizer
+author=port-kit
+description=Removes integrity spoof props and SELinux permissive-domain exceptions from the final image.

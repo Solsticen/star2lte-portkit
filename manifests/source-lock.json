@@ -1,0 +1,176 @@
+{
+  "git_lfs": {
+    "archive": "cache/source/un1ca-lfs-cfacafeb.tar",
+    "bytes": 2467102720,
+    "commit": "cfacafeb0681a920cef5cdd723b6cec1cdedbb02",
+    "materialized_bytes": 2736806034,
+    "object_bytes": 2462886230,
+    "object_count": 3219,
+    "path_count": 4279,
+    "sha256": "42d545cc5f18651de320713c6de50d98e280f920bac55400f0f0800d3ecb9bda"
+  },
+  "gradle": {
+    "dependency_cache": {
+      "bytes": 36408830,
+      "path": "cache/gradle/gradle-modules-apktool-signapk-20260929.tar.gz",
+      "scope": "Apktool and signapk dependencies resolved by their pinned Gradle wrappers",
+      "sha256": "37ca16d449fb18ff67cc7e14c43675bbeffb26f43a1730845951272470723091"
+    },
+    "distributions": [
+      {
+        "bytes": 224631095,
+        "official_sha256_url": "https://services.gradle.org/distributions/gradle-8.14.4-all.zip.sha256",
+        "path": "cache/gradle/gradle-8.14.4-all.zip",
+        "project": "external/apktool",
+        "sha256": "e571f9dc2cafeabaf6319756838042bb27c3c1aad307d41c1400cb12dec7b9e0",
+        "version": "8.14.4"
+      },
+      {
+        "bytes": 140320662,
+        "official_sha256_url": "https://services.gradle.org/distributions/gradle-9.5.1-bin.zip.sha256",
+        "path": "cache/gradle/gradle-9.5.1-bin.zip",
+        "project": "external/signapk",
+        "sha256": "bafc141b619ad6350fd975fc903156dd5c151998cc8b058e8c1044ab5f7b031f",
+        "version": "9.5.1"
+      }
+    ]
+  },
+  "nested_dependencies": [
+    {
+      "archive": "cache/nested/platform-build-signapk-b815dded1eafbf06191a6ae306956bb6ed6fb415.zip",
+      "bytes": 15149,
+      "commit": "b815dded1eafbf06191a6ae306956bb6ed6fb415",
+      "copies": [
+        {
+          "from": "external/signapk/external/platform_build/tools/signapk/src/com/android/signapk/SignApk.java",
+          "to": "external/signapk/signapk/src/main/java/com/android/signapk/SignApk.java"
+        },
+        {
+          "from": "external/signapk/external/platform_build/tools/signapk/src/com/android/signapk/CountingOutputStream.java",
+          "to": "external/signapk/signapk/src/main/java/com/android/signapk/CountingOutputStream.java"
+        }
+      ],
+      "parent_path": "external/signapk",
+      "path": "external/platform_build",
+      "sha256": "63d5a93107d52252461b7bce4ced96279a208d4b427c6e1bd01a158bdb33b5dc"
+    }
+  ],
+  "python_wheels": [
+    {
+      "bytes": 136983,
+      "path": "cache/pip/certifi-2026.7.22-py3-none-any.whl",
+      "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+    },
+    {
+      "bytes": 248801,
+      "path": "cache/pip/charset_normalizer-3.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "b9af956078716df40d985fb0dfeb2c2120c5ca92ba4ff4b388acfd01cdc14d08"
+    },
+    {
+      "bytes": 251240,
+      "path": "cache/pip/charset_normalizer-3.5.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "15f024313246a4ed976c60f440bb8d257815513a681d212ff74fd46f7d715a90"
+    },
+    {
+      "bytes": 25335,
+      "path": "cache/pip/colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    {
+      "bytes": 69583,
+      "path": "cache/pip/idna-3.20-py3-none-any.whl",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    {
+      "bytes": 129956,
+      "path": "cache/pip/packaging-26.3-py3-none-any.whl",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    {
+      "bytes": 2139169,
+      "path": "cache/pip/pycryptodomex-3.20.0-cp35-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "bca649483d5ed251d06daf25957f802e44e6bb6df2e8f218ae71968ff8f8edc4"
+    },
+    {
+      "bytes": 62574,
+      "path": "cache/pip/requests-2.31.0-py3-none-any.whl",
+      "sha256": "58cd2187c01e70e6e26505bca751777aa9f2ee0b7f4300988b709f44e013003f"
+    },
+    {
+      "bytes": 821485,
+      "path": "cache/pip/setuptools-69.2.0-py3-none-any.whl",
+      "sha256": "c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c"
+    },
+    {
+      "bytes": 78296,
+      "path": "cache/pip/tqdm-4.66.2-py3-none-any.whl",
+      "sha256": "1ee4f8a893eb9bef51c6e35730cebf234d5d0b6bd112b0271e10ed7c24a02bd9"
+    },
+    {
+      "bytes": 135717,
+      "path": "cache/pip/urllib3-2.8.0-py3-none-any.whl",
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "bytes": 33320,
+      "path": "cache/pip/wheel-0.48.0-py3-none-any.whl",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+    }
+  ],
+  "repository": {
+    "branch": "Android-16",
+    "bundle": {
+      "bytes": 2092413549,
+      "path": "cache/source/un1ca-9810-cfacafeb.bundle",
+      "ref": "refs/heads/port-kit-base",
+      "sha256": "6545c9c494d53af71617e168b375e5cf38b146695cf33f7493c214e7af7ecc0f"
+    },
+    "commit": "cfacafeb0681a920cef5cdd723b6cec1cdedbb02",
+    "url": "https://github.com/Eend15/Unofficial-Un1ca-9810.git"
+  },
+  "schema": 1,
+  "submodules": [
+    {
+      "archive": "cache/submodules/android-tools-recursive-5a3729b98ab2982e72fa52174b784e80fd5a6f15.tar.gz",
+      "bytes": 409523591,
+      "commit": "5a3729b98ab2982e72fa52174b784e80fd5a6f15",
+      "path": "external/android-tools",
+      "sha256": "47cfc016bed13c8e43672910078ca04df1e517a926f881100e8aa21f8f4c8574"
+    },
+    {
+      "archive": "cache/submodules/apktool-1c1d15b070c2138d958fa8b685d430c49c4bb117.zip",
+      "bytes": 27113765,
+      "commit": "1c1d15b070c2138d958fa8b685d430c49c4bb117",
+      "path": "external/apktool",
+      "sha256": "ea2634333c1f327cbce0290733e4693a5470925a4d71a88de7d5aa8904d274e9"
+    },
+    {
+      "archive": "cache/submodules/erofs-utils-recursive-620bf019a3eb6a9a2d8fa807a3034e5cc2b38d8a.tar.gz",
+      "bytes": 41848075,
+      "commit": "620bf019a3eb6a9a2d8fa807a3034e5cc2b38d8a",
+      "path": "external/erofs-utils",
+      "sha256": "f0eba24fd2f37c2efba1affa8974f08854fe4dc9994bd9794523b3a5791c7366"
+    },
+    {
+      "archive": "cache/submodules/img2sdat-fc05bbf92bc0218d86145e85145a3fbdcbad0ce6.zip",
+      "bytes": 72911,
+      "commit": "fc05bbf92bc0218d86145e85145a3fbdcbad0ce6",
+      "path": "external/img2sdat",
+      "sha256": "7385c63162e8ddea12cdf89262d9bdb2f99c7bba3a5af51fa55ab20516da865b"
+    },
+    {
+      "archive": "cache/submodules/samloader-3c372007945d4f3f165433a1d5ae40523d7f68bf.zip",
+      "bytes": 50303,
+      "commit": "3c372007945d4f3f165433a1d5ae40523d7f68bf",
+      "path": "external/samloader",
+      "sha256": "837ec12b5c1e971f3ef0944141b9d1b0a5dae667e0083cdf7908d406bb988bf7"
+    },
+    {
+      "archive": "cache/submodules/signapk-af525c285fbd560a428aa66509089ae2444bd394.zip",
+      "bytes": 66641,
+      "commit": "af525c285fbd560a428aa66509089ae2444bd394",
+      "path": "external/signapk",
+      "sha256": "b128ec7e90cbec43f21faeed21200491f49350a0b81a631e56a2fc05aaa00841"
+    }
+  ]
+}

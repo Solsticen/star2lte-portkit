@@ -1,0 +1,9 @@
+service portkit_pf_consumers /system/bin/sh /system/etc/portkit/phonefarm-consumers.sh
+    class late_start
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    disabled
+    oneshot
+on property:sys.boot_completed=1
+    start portkit_pf_consumers

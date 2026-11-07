@@ -1,0 +1,6 @@
+# Temporary bring-up logging; remove before packaging a release ROM.
+on init
+    symlink /dev/kmsg /dev/kmsg_debug
+
+on boot
+# Phonefarm: backend disabled by design

@@ -1,0 +1,288 @@
+{
+  "status": "HAL_ENUMERATION_RUNTIME_VERIFIED_NOT_CAPTURE_TESTED",
+  "files": {
+    "libui.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libui.so",
+      "sha256": "036cd4a69aa4f5184c7b86e0ce8280b3437cca9fe1cd29fb322ba207cbf0b406",
+      "size": 244091,
+      "needed": [
+        "android.hardware.graphics.common-V5-ndk.so",
+        "android.hardware.graphics.allocator-V2-ndk.so",
+        "android.hardware.graphics.allocator@2.0.so",
+        "android.hardware.graphics.allocator@3.0.so",
+        "android.hardware.graphics.allocator@4.0.so",
+        "android.hardware.graphics.common@1.2.so",
+        "android.hardware.graphics.mapper@2.0.so",
+        "android.hardware.graphics.mapper@2.1.so",
+        "android.hardware.graphics.mapper@3.0.so",
+        "android.hardware.graphics.mapper@4.0.so",
+        "libbase.so",
+        "libbinder_ndk.so",
+        "libcutils.so",
+        "libgralloctypes.so",
+        "libhidlbase.so",
+        "libsync.so",
+        "libutils.so",
+        "liblog.so",
+        "libvndksupport.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.common-V5-ndk.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.common-V5-ndk.so",
+      "sha256": "4b1708eafb4dafeb9475b0766d56ae4a3a852a8ef515d904cb807a4898a19e2c",
+      "size": 27047,
+      "needed": [
+        "libbinder_ndk.so",
+        "android.hardware.common-V2-ndk.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.common-V2-ndk.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.common-V2-ndk.so",
+      "sha256": "b0a34a922de6d0f4a1528df37d87faf500162b4c3342a2ec93f15a4b4eb84ef1",
+      "size": 13735,
+      "needed": [
+        "libbinder_ndk.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.allocator-V2-ndk.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.allocator-V2-ndk.so",
+      "sha256": "060a34e8bc6dae7906c9a9071f17c424722024e8642f08b31c95d994c7248f93",
+      "size": 41915,
+      "needed": [
+        "libbinder_ndk.so",
+        "android.hardware.common-V2-ndk.so",
+        "android.hardware.graphics.common-V5-ndk.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.allocator@2.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.allocator@2.0.so",
+      "sha256": "0c011d8663d031c85d2b9e9c5badd5e3fe7e72d358b2580880b6d2f691724679",
+      "size": 70695,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.mapper@2.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.common@1.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.common@1.0.so",
+      "sha256": "8c53088a0f37bc4e6e3bee0502ad82113a243fdb2bf1a4bed6d44513c01206b9",
+      "size": 10131,
+      "needed": [
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.mapper@2.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.mapper@2.0.so",
+      "sha256": "2f13213808afa60b75522c75a57aac43c05a7662a3197d6563aab97cb80049dc",
+      "size": 80283,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.allocator@3.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.allocator@3.0.so",
+      "sha256": "64dce875eb7ceda9114038c7f65405ed3dc8174b4228008592bfbfc0fb3cf6dd",
+      "size": 70727,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "android.hardware.graphics.common@1.2.so",
+        "android.hardware.graphics.mapper@3.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.common@1.1.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.common@1.1.so",
+      "sha256": "e93dc08b890f074545f877f335319682ed5ebf5007679e26db6f373252a552bc",
+      "size": 10139,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.common@1.2.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.common@1.2.so",
+      "sha256": "ee4b7bceddbd7a314f661598aedccea5a53c9eaeb52fbf3319341b5684a01384",
+      "size": 10471,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.mapper@3.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.mapper@3.0.so",
+      "sha256": "5d837df6738ea6e3a2994f821c5b23b8089201d486926b9682fc0ca55c54a57b",
+      "size": 86163,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "android.hardware.graphics.common@1.2.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.allocator@4.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.allocator@4.0.so",
+      "sha256": "466295f11b3f46e0bafff4442f09a7d3f7d3bbecb2c8b36566550856260f5d5a",
+      "size": 65843,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "android.hardware.graphics.common@1.2.so",
+        "android.hardware.graphics.mapper@4.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.mapper@4.0.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.mapper@4.0.so",
+      "sha256": "730871c457c584159c1cdb7fc32c0d5ac0fe61fd94b7837f2867c44835d1de32",
+      "size": 111027,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "android.hardware.graphics.common@1.2.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "android.hardware.graphics.mapper@2.1.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/android.hardware.graphics.mapper@2.1.so",
+      "sha256": "6f23e864c1a18bdbb2d7b288eb5c3351a518947717ccae5b360cab0a95ab8d76",
+      "size": 80671,
+      "needed": [
+        "android.hardware.graphics.common@1.0.so",
+        "android.hardware.graphics.common@1.1.so",
+        "android.hardware.graphics.mapper@2.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libgralloctypes.so": {
+      "source": "/home/mkla1111/s9-port-build/port-kit/workspace/un1ca/unica/patches/exynos9810_device_stack/embedded/exynos9810_legacy_port/device_port/patches/general_fixes/system/lib/libgralloctypes.so",
+      "sha256": "ff9ca443b31947d64c1ecf6995897b515df1dd29869b9caec55ed9fa3496f1e6",
+      "size": 51223,
+      "needed": [
+        "android.hardware.graphics.common-V5-ndk.so",
+        "android.hardware.graphics.mapper@4.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    }
+  },
+  "existing_dependencies": [
+    "libapexsupport.so",
+    "libbase.so",
+    "libbinder.so",
+    "libbinder_ndk.so",
+    "libc++.so",
+    "libc.so",
+    "libcgrouprc.so",
+    "libcutils.so",
+    "libdl.so",
+    "libdl_android.so",
+    "libhardware.so",
+    "libhidlbase.so",
+    "liblog.so",
+    "libm.so",
+    "libprocessgroup.so",
+    "libsync.so",
+    "libutils.so",
+    "libvndksupport.so",
+    "libz.so"
+  ],
+  "scope": "Only add missing private ARM32 UI dependencies; no linker permission or namespace change",
+  "device_evidence": "camera-ui-trial-camera-service-bounded.txt: 3 public cameras,7 HAL IDs, provider PID1325 stable",
+  "no_namespace_permission_change": true,
+  "no_existing_file_replacement": true,
+  "full_codec_validation": false
+}

@@ -1,0 +1,12 @@
+{
+  "status": "BASIC_RUNTIME_VERIFIED_NOT_THERMAL_STRESS_CERTIFIED",
+  "change": "SIOP selector ssrm_default -> siop_default",
+  "source_sha256": "4a0d0a25e67fc108934b87c01d9c99e5ab6df2530af4c9509440c5d455abdf0d",
+  "target_sha256": "24a291f1f2048d2946babac2fe35a666ca5e99dfc7ece911622f8b2cd78790b0",
+  "evidence": [
+    "SDHMS PID3788 stable >5min, no NPU crash",
+    "Thermal HAL2.0 connected and reports actual AP/BAT/USB/SKIN temperatures",
+    "ADB shell, boot_completed1 and Enforcing retained"
+  ],
+  "no_apk_or_signature_change": true
+}

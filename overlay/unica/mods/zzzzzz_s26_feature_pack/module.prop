@@ -1,0 +1,5 @@
+id=s26_feature_pack
+name=S26+ audited feature pack
+author=port-kit
+description=Copies only approved framework-independent S26+ resources and explicitly reviewed app payloads.
+

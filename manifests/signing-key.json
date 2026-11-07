@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "algorithm": "RSA-4096 / SHA-256",
+  "private_key": "private/ota/portkit_ota.pk8",
+  "private_key_bytes": 2376,
+  "private_key_sha256": "2c662ac8a19637f2f4afd9d9b109d1b9388527b0324824ed101db75aeaf1c2c6",
+  "certificate": "private/ota/portkit_ota.x509.pem",
+  "certificate_bytes": 1835,
+  "certificate_sha256": "165275a717605afc55d0963b135e7060e02e69dd93dc5bb53d799736e2201d4d",
+  "certificate_der_sha256": "0f411bfa5fd60a01d571f30d5f861b82d906a03249fa3b7c27c0fedce5c9b483",
+  "created_for": "star2lte-s25fe-s26-trusted",
+  "handling": "Keep the PK8 private and backed up; publish only the certificate/hash."
+}

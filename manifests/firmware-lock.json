@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "sealed_manifest": "manifests/firmware-sealed.json",
+  "firmwares": [
+    {
+      "role": "s25fe_core",
+      "required": true,
+      "model": "SM-S731B",
+      "csc": "EUX",
+      "android": 16,
+      "one_ui": "8.0",
+      "pda": "S731BXXU1AYIB",
+      "csc_build": "S731BOXM1AYIB",
+      "cp": "S731BXXU1AYIB",
+      "data": "S731BXXU1AYIB",
+      "downloaded_marker": "S731BXXU1AYIB/S731BOXM1AYIB/S731BXXU1AYIB/S731BXXU1AYIB",
+      "archive_name": "EUX-S731BXXU1AYIB-20250925082821.zip",
+      "archive_glob": "*S731BXXU1AYIB*.zip",
+      "expected_bytes": 19838755719,
+      "known_md5": "676e68b2de2a9d729ab41b3e6e95cf29",
+      "source_url": "https://samfrew.com/download/Galaxy__S25__FE__/xhze/EUX/S731BXXU1AYIB/S731BOXM1AYIB",
+      "security_patch": "2025-09-01"
+    },
+    {
+      "role": "s26plus_feature",
+      "required": true,
+      "model": "SM-S947B",
+      "csc": "EUX",
+      "android": 16,
+      "one_ui": "8.5",
+      "pda": "S947BXXS4AZHA",
+      "csc_build": "S947BOXM4AZHA",
+      "cp": "S947BXXS4AZHA",
+      "data": "S947BXXS4AZHA",
+      "downloaded_marker": "S947BXXS4AZHA/S947BOXM4AZHA/S947BXXS4AZHA/S947BXXS4AZHA",
+      "archive_name": "EUX-S947BXXS4AZHA-20260814073341.zip",
+      "archive_glob": "*S947BXXS4AZHA*.zip",
+      "expected_bytes": 23686065926,
+      "known_md5": "f69185436672cc97116662e53d9d24e3",
+      "source_url": "https://samfrew.com/download/Galaxy__S26%2B__/pfnj/EUX/S947BXXS4AZHA/S947BOXM4AZHA",
+      "security_patch": "2026-08-05"
+    },
+    {
+      "role": "star2lte_target",
+      "required": true,
+      "model": "SM-G965F",
+      "csc": "PHN",
+      "android": 10,
+      "one_ui": "2.5",
+      "pda": "G965FXXUHFVG4",
+      "csc_build": "G965FOXMHFVB4",
+      "cp": "G965FXXUHFVB4",
+      "data": "G965FXXUHFVG4",
+      "downloaded_marker": "G965FXXUHFVG4/G965FOXMHFVB4/G965FXXUHFVB4/G965FXXUHFVG4",
+      "archive_name": "PHN-G965FXXUHFVG4-20220822172600.zip",
+      "archive_glob": "*G965FXXUHFVG4*.zip",
+      "expected_bytes": 5060798418,
+      "known_md5": "0d38363c56d0bb0a0da6af6e5af8ecda",
+      "source_url": "https://samfrew.com/download/Galaxy__S9%2B__/leso/PHN/G965FXXUHFVG4/G965FOXMHFVB4",
+      "security_patch": "2022-03-01"
+    }
+  ]
+}

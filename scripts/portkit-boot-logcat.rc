@@ -1,0 +1,15 @@
+# Temporary bring-up logging; remove before packaging a release ROM.
+on init
+    symlink /dev/kmsg /dev/kmsg_debug
+
+on boot
+    start portkit-boot-logcat
+
+service portkit-boot-logcat /system/bin/portkit-boot-log-wrapper -c "echo portkit-shell-started; cat /linkerconfig/ld.config.txt > /data/local/tmp/portkit-generated-linker.txt; exec /system/bin/logcat -b all -v threadtime -f /data/local/tmp/portkit-bootlog.txt -r 4096 -n 2"
+    class core
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    stdio_to_kmsg
+    disabled
+    oneshot

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "donor": "SM-S947B_EUX",
+  "base": "SM-S731B_EUX",
+  "signer_gate": {
+    "algorithm": "SHA-256 over DER X.509 signer certificate",
+    "require_apk_verification": true,
+    "require_every_signer_in_base": true,
+    "verifier": "Android apksig 9.2.1 from the locked offline Gradle cache"
+  },
+  "default_payload": [
+    {
+      "partition": "product",
+      "path": "media",
+      "reason": "architecture-independent S26+ media resources",
+      "required": false
+    }
+  ],
+  "never_copy_prefixes": [
+    "vendor/",
+    "odm/",
+    "vendor_dlkm/",
+    "odm_dlkm/",
+    "system_dlkm/",
+    "kernel/",
+    "avb/"
+  ],
+  "never_copy_name_patterns": [
+    "*camera*provider*",
+    "*biometric*service*",
+    "*fingerprint*service*",
+    "*radio*service*",
+    "*telephony*",
+    "*ims*service*",
+    "*nfc*service*",
+    "*wifi*service*",
+    "*bluetooth*service*",
+    "*usb*service*",
+    "*sensor*service*",
+    "*location*service*",
+    "*thermal*service*",
+    "*power*service*",
+    "*security*service*",
+    "*knox*",
+    "*vault*",
+    "*systemui*",
+    "*settings*",
+    "*permission*controller*",
+    "*package*installer*",
+    "*keymaster*",
+    "*gatekeeper*",
+    "*weaver*",
+    "*ese*service*",
+    "*secureelement*"
+  ],
+  "candidate_partitions": ["system", "product", "system_ext"],
+  "approval_file": "generated/s26-feature-pack.approved.tsv"
+}

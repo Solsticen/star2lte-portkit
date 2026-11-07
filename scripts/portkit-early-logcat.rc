@@ -1,0 +1,12 @@
+# Temporary early boot diagnostics; remove before release.
+on post-fs
+    start portkit-early-logcat
+
+service portkit-early-logcat /system/bin/portkit-early-log-wrapper -c "echo portkit-early-shell-started; cat /linkerconfig/ld.config.txt > /data/local/tmp/portkit-early-linker.txt; exec /system/bin/logcat -b all -v threadtime -f /data/local/tmp/portkit-keymaster-config.txt -r 16384 -n 4"
+    class core
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    stdio_to_kmsg
+    disabled
+    oneshot

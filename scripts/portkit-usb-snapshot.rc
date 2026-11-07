@@ -1,0 +1,16 @@
+# Temporary diagnostic; excluded from release overlays.
+on boot
+    start portkit-usb-snapshot
+
+service portkit-usb-snapshot /system/bin/portkit-usb-snapshot-wrapper -c "exec /system/bin/sh /system/etc/portkit-usb-snapshot.sh"
+    class core
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    stdio_to_kmsg
+    disabled
+    oneshot
+
+# Automatically return after this temporary capture completes on a booted OS.
+on property:init.svc.portkit-usb-snapshot=stopped && property:sys.boot_completed=1
+    setprop sys.powerctl reboot,recovery

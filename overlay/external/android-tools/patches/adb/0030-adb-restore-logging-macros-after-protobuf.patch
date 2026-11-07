@@ -1,0 +1,82 @@
+From b60e2028255af2d775bcc233883fddc70fa68af4 Mon Sep 17 00:00:00 2001
+From: port-kit <port-kit@localhost>
+Date: Wed, 30 Sep 2026 00:01:00 +0000
+Subject: [PATCH] adb: restore logging macros after protobuf includes
+
+---
+ adb_logging_compat.h    | 26 ++++++++++++++++++++++++++
+ client/mdns_tracker.cpp |  1 +
+ transport.cpp           |  5 ++++-
+ 3 files changed, 31 insertions(+), 1 deletion(-)
+ create mode 100644 adb_logging_compat.h
+
+diff --git a/adb_logging_compat.h b/adb_logging_compat.h
+new file mode 100644
+index 0000000..8deecc3
+--- /dev/null
++++ b/adb_logging_compat.h
+@@ -0,0 +1,26 @@
++#pragma once
++
++// Protobuf 30+ may include Abseil logging after android-base/logging.h and
++// adb_trace.h. Restore the locked Android/adb macros after all other headers.
++#ifdef LOG
++#undef LOG
++#endif
++#define LOG(severity) LOGGING_PREAMBLE(severity) && LOG_STREAM(severity)
++
++#ifdef PLOG
++#undef PLOG
++#endif
++#define PLOG(severity)                                                           \
++    LOGGING_PREAMBLE(severity) &&                                                \
++        ::android::base::LogMessage(__FILE__, __LINE__, SEVERITY_LAMBDA(severity), \
++                                    _LOG_TAG_INTERNAL, errno)                    \
++            .stream()
++
++#ifdef VLOG
++#undef VLOG
++#endif
++#define VLOG(TAG)                 \
++    if (LIKELY(!VLOG_IS_ON(TAG))) \
++        ;                         \
++    else                          \
++        LOG(DEBUG)
+diff --git a/client/mdns_tracker.cpp b/client/mdns_tracker.cpp
+index 2a9c5da..61250e0 100644
+--- a/client/mdns_tracker.cpp
++++ b/client/mdns_tracker.cpp
+@@ -25,6 +25,7 @@
+ #include "adb_trace.h"
+ #include "adb_wifi.h"
+ #include "client/discovered_services.h"
++#include "adb_logging_compat.h"
+ 
+ struct MdnsTracker {
+     explicit MdnsTracker() {}
+diff --git a/transport.cpp b/transport.cpp
+index cf8561f..18199af 100644
+--- a/transport.cpp
++++ b/transport.cpp
+@@ -51,7 +51,6 @@
+ #include "adb.h"
+ #include "adb_auth.h"
+ #include "adb_io.h"
+-#include "adb_trace.h"
+ #include "adb_utils.h"
+ #include "fdevent/fdevent.h"
+ #include "sysdeps/chrono.h"
+@@ -63,6 +62,10 @@
+ #include "client/usb.h"
+ #endif
+ 
++// Keep adb logging macros after protobuf/Abseil headers.
++#include "adb_trace.h"
++#include "adb_logging_compat.h"
++
+ using namespace adb::crypto;
+ using namespace adb::tls;
+ using namespace std::string_literals;
+-- 
+2.55.0
+

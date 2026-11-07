@@ -1,0 +1,262 @@
+{
+  "status": "BACKEND_RUNTIME_VERIFIED_FRONTEND_COMPATIBILITY_OUTSTANDING",
+  "files": {
+    "system/lib64/libvkjni.so": {
+      "source": "system/system/lib64/libvkjni.so",
+      "source_sha256": "61446ebabdadd7a2faa8d0c50424d7089c074930bdf172920880178e61b3cf7d",
+      "sha256": "fbfe31c574e142069f00a6ee5ba27c6b6ad7a5b3f1321f9638e09f9300cd5fb6",
+      "size": 135329,
+      "needed": [
+        "libvkmanager_s9.so",
+        "libcutils.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/system/lib64/hw/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:system_lib_file:s0",
+      "mode": "0644",
+      "build_destination": "system/system/lib64/libvkjni.so",
+      "diagnostics_removed": null
+    },
+    "system/lib64/hw/vaultkeeper1/libvkmanager_s9.so": {
+      "source": "system/system/lib64/libvkmanager.so",
+      "source_sha256": "5134f49a160378c44bcfb8664813a69689fb959a019a1f931ca15997a08610c6",
+      "sha256": "b5f33151916f1ab27d6bf91cf215c35ed76360df92de4cec2c525b282829a9cf",
+      "size": 135161,
+      "needed": [
+        "vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/system/lib64/hw/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:system_lib_file:s0",
+      "mode": "0644",
+      "build_destination": "system/system/lib64/hw/vaultkeeper1/libvkmanager_s9.so",
+      "diagnostics_removed": null
+    },
+    "system/lib64/hw/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so": {
+      "source": "system/system/lib64/vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+      "source_sha256": "96fb99d9af1ca5108d96ef7435ba3ef8c0942e040a478caf70dab674dcfd3027",
+      "sha256": "478a198d3d219f1a60ca52330a7db5700e44567d6a546b81ec90ffc4ab746d9e",
+      "size": 163769,
+      "needed": [
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/system/lib64/hw/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:system_lib_file:s0",
+      "mode": "0644",
+      "build_destination": "system/system/lib64/hw/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+      "diagnostics_removed": null
+    },
+    "vendor/bin/vaultkeeperd": {
+      "source": "vendor/bin/vaultkeeperd",
+      "source_sha256": "aeb1147cb667a4e11ad2d0fa93cd692d7fa08fb75a9c0ae3f69b96e5df8019d0",
+      "sha256": "77ce05ea55236bcc1e7bab03d8b4aa3ecd610c22a2763151df83b3052ebe7c4f",
+      "size": 69505,
+      "needed": [
+        "libdsms_vendor.so",
+        "libvkservice.so",
+        "libcutils.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vaultkeeperd_exec:s0",
+      "mode": "0755",
+      "build_destination": "vendor/bin/vaultkeeperd",
+      "diagnostics_removed": null
+    },
+    "vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service": {
+      "source": "vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service",
+      "source_sha256": "17a7717b0ee205ebf62740e45aad70ce553ea8b63fc799c5e3f78338ab340c87",
+      "sha256": "88afb2898954d1aafa074a18875c74cdff1f4a434a9f165752e2de5ef5d122c9",
+      "size": 72129,
+      "needed": [
+        "liblog.so",
+        "libbase.so",
+        "libutils.so",
+        "libhardware.so",
+        "libhidlbase.so",
+        "vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+        "libvkmanager_vendor.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vaultkeeperd_exec:s0",
+      "mode": "0755",
+      "build_destination": "vendor/bin/vendor.samsung.hardware.security.vaultkeeper@1.0-service",
+      "diagnostics_removed": null
+    },
+    "vendor/lib64/vaultkeeper1/libvkmanager_vendor.so": {
+      "source": "vendor/lib64/libvkmanager_vendor.so",
+      "source_sha256": "30263cef08202a269bad5fec8847ea61ed8aa9c096909ba61493a1924986f2e9",
+      "sha256": "b0a06ebfa446c9332d5fadfe353471819af4b73e73ceff4acef029176c27cced",
+      "size": 72289,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vendor_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/lib64/vaultkeeper1/libvkmanager_vendor.so",
+      "diagnostics_removed": null
+    },
+    "vendor/lib64/vaultkeeper1/libvkservice.so": {
+      "source": "vendor/lib64/libvkservice.so",
+      "source_sha256": "a024acb67cfcb045bc143352ac6c0a7e3446f85f073fafc6430bbeaa0375390d",
+      "sha256": "33636c789ae22f5cd83018d66ce713adc0997ff581c2bd0ae73ac98206a73d27",
+      "size": 70825,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libMcClient.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vendor_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/lib64/vaultkeeper1/libvkservice.so",
+      "diagnostics_removed": null
+    },
+    "vendor/lib64/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so": {
+      "source": "vendor/lib64/vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+      "source_sha256": "dd8b41a5ea21519cae4677afd6b239b25b9e9661341a73f203e6f547e173812f",
+      "sha256": "4a3b417d00d52166d3b270ea8dfa5a15a7a2a514daa15c87635cf36065e0112f",
+      "size": 163769,
+      "needed": [
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "liblog.so",
+        "libutils.so",
+        "libcutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vendor_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/lib64/vaultkeeper1/vendor.samsung.hardware.security.vaultkeeper@1.0.so",
+      "diagnostics_removed": null
+    },
+    "vendor/lib64/vaultkeeper1/libdsms_vendor.so": {
+      "source": "vendor/lib64/libdsms_vendor.so",
+      "source_sha256": "ff9fe19f7ab006dee5720645ba55db946c2923558bd562b2f455dde28ec1ce39",
+      "sha256": "1931f39bdd9d7eb5b18b1a32b69073f1d887ce8992e8ac0bd145774436b24d47",
+      "size": 69297,
+      "needed": [
+        "liblog.so",
+        "libbinder.so",
+        "libutils.so",
+        "libcutils.so",
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "vendor.samsung.frameworks.security.dsms@1.0.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vendor_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/lib64/vaultkeeper1/libdsms_vendor.so",
+      "diagnostics_removed": null
+    },
+    "vendor/lib64/vaultkeeper1/libMcClient.so": {
+      "source": "vendor/lib64/libMcClient.so",
+      "source_sha256": "3606fe238f5a93d89578139c346d08840a7d2745dcc2ebecef048a5ef4e669d1",
+      "sha256": "62517d90aa11d8d80b6038655befa36b6ef4612bc53aee574f87e3fd48ef9e0e",
+      "size": 69809,
+      "needed": [
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "runpath": "/vendor/lib64/vaultkeeper1",
+      "code_sections_unchanged": true,
+      "context": "u:object_r:vendor_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/lib64/vaultkeeper1/libMcClient.so",
+      "diagnostics_removed": null
+    },
+    "vendor/etc/init/vaultkeeper_common.rc": {
+      "source": "vendor/etc/init/vaultkeeper_common.rc",
+      "source_sha256": "3dfef6de357c2da57c6fd2d111d8abc033ad9f2734d35c3991701f6904391c93",
+      "sha256": "3dfef6de357c2da57c6fd2d111d8abc033ad9f2734d35c3991701f6904391c93",
+      "size": 447,
+      "context": "u:object_r:vendor_configs_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/etc/init/vaultkeeper_common.rc",
+      "diagnostics_removed": true
+    },
+    "vendor/etc/vintf/manifest/vaultkeeper_manifest.xml": {
+      "source": "vendor/etc/vintf/manifest/vaultkeeper_manifest.xml",
+      "source_sha256": "c7d9959d8451969ecb1b8fc6f0573d3ee0c7fa0d3e489d3be916b1815bd61a22",
+      "sha256": "c7d9959d8451969ecb1b8fc6f0573d3ee0c7fa0d3e489d3be916b1815bd61a22",
+      "size": 346,
+      "context": "u:object_r:vendor_configs_file:s0",
+      "mode": "0644",
+      "build_destination": "vendor/etc/vintf/manifest/vaultkeeper_manifest.xml",
+      "diagnostics_removed": null
+    }
+  },
+  "verified": [
+    "Actual device linker closures/strong versioned symbol audit",
+    "Enforcing system UID vaultkeeperd/HIDL1.0 runtime",
+    "Genuine Trustonic initialize TAret0",
+    "Legacy KnoxGuard read-only initialized query TAret0",
+    "Existing TEE AES/GCM remains working"
+  ],
+  "not_verified": [
+    "Full legacy KG service/client integration",
+    "Bluetooth compatibility",
+    "Rampart support (original ACL denies)"
+  ],
+  "no_release_zip": true
+}

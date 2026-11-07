@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "role": "tested_exynos9810_ramdisk",
+      "path": "assets/boot/exynos9810-ramdisk.img",
+      "source": "DuhanROM V4.3 boot-tested ramdisk on SM-G965F Exynos9810",
+      "bytes": 1142800,
+      "sha256": "1b059d65c342ceb41fcd32bb06545bd75265ff674337d3a0d00efcf2a2932b4d",
+      "tested": true
+    },
+    {
+      "role": "trusted_ext4_kernel",
+      "path": "assets/kernel/DS-ACK-V1.12-08.05.2026-Enforcing-OneUI7.zip",
+      "source": "https://github.com/duhansysl/exynos9810-kernel/releases/tag/V1.12",
+      "bytes": 43623237,
+      "sha256": "9a6bad44f3a1a14d43f108fcebeeedfc1b924685f7f13931d902077bceb5c072",
+      "selinux": "enforcing",
+      "kernelsu": false,
+      "filesystem": "ext4"
+    }
+  ]
+}
